@@ -47,3 +47,7 @@ gem 'bootstrap3-datetimepicker-rails', '~> 4.17', '>= 4.17.47'
 gem 'execjs', '~> 2.10'
 
 gem 'csv', '~> 3.3'
+
+# rdoc 8 no longer depends on psych. Without this line psych leaves Gemfile.lock
+# and the app silently falls back to the older psych bundled with Ruby.
+gem 'psych', '~> 5.5', '>= 5.5.4'

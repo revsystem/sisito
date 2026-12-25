@@ -233,7 +233,7 @@ GEM
     psych (5.5.5)
       date
       stringio
-    puma (8.0.4)
+    puma (8.0.6)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -368,7 +368,7 @@ DEPENDENCIES
   omniauth-google-oauth2 (~> 1.1, >= 1.1.2)
   pry-rails (~> 0.3.9)
   psych (~> 5.5, >= 5.5.4)
-  puma (~> 8.0, >= 8.0.4)
+  puma (~> 8.0, >= 8.0.5)
   rack-health (~> 0.1.2)
   rails (~> 8.1)
   sisimai (~> 5.8, >= 5.8.0)

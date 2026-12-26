@@ -230,10 +230,10 @@ GEM
       method_source (~> 1.0)
     pry-rails (0.3.11)
       pry (>= 0.13.0)
-    psych (5.3.1)
+    psych (5.5.5)
       date
       stringio
-    puma (8.0.4)
+    puma (8.0.6)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -284,9 +284,14 @@ GEM
     rb-fsevent (0.11.2)
     rb-inotify (0.11.1)
       ffi (~> 1.0)
-    rdoc (7.2.0)
+    rbs (4.4.0)
+      logger
+      prism (>= 1.6.0)
+      tsort
+    rdoc (8.2.0)
       erb
-      psych (>= 4.0.0)
+      prism (>= 1.6.0)
+      rbs (>= 4.0.0)
       tsort
     reline (0.6.3)
       io-console (~> 0.5)
@@ -362,7 +367,8 @@ DEPENDENCIES
   omniauth (~> 2.4, >= 2.4.2)
   omniauth-google-oauth2 (~> 1.1, >= 1.1.2)
   pry-rails (~> 0.3.9)
-  puma (~> 8.0, >= 8.0.4)
+  psych (~> 5.5, >= 5.5.4)
+  puma (~> 8.0, >= 8.0.5)
   rack-health (~> 0.1.2)
   rails (~> 8.1)
   sisimai (~> 5.8, >= 5.8.0)
